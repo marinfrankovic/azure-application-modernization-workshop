@@ -1,4 +1,4 @@
-fastapi==0.115.6
-uvicorn[standard]==0.34.0
-pydantic==2.10.4
-opencensus-ext-azure==1.1.13
+fastapi==0.139.0
+uvicorn[standard]==0.51.0
+pydantic==2.13.4
+opencensus-ext-azure==1.1.15
